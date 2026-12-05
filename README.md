@@ -1,6 +1,6 @@
 # core — website
 
-Static site for **core**, salon at Carrer de Bailèn, 12, Vilanova i la Geltrú.
+Static site for **core**, a salon at Carrer de Bailèn, 12, Vilanova i la Geltrú.
 
 Three languages, server-rendered HTML per locale, plain CSS and one small
 progressive-enhancement script. No framework, no runtime dependencies.
